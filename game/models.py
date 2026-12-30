@@ -7,3 +7,11 @@ class games(models.Model):
     price = models.IntegerField()
     caption = models.TextField()
     gener = models.CharField(max_length=50)
+    publish_date = models.DateTimeField(auto_now_add=True)
+
+    class Meta:
+        verbose_name = "new game"
+        verbose_name_plural = "game hub"
+
+    def __str__(self):
+        return f"{self.title}, {self.price}"
